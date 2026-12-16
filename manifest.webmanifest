@@ -10,9 +10,15 @@
   "theme_color": "#101116",
   "icons": [
     {
-      "src": "icon-photo.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "nazs-icon-192(1).png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "nazs-icon-512(1).png",
+      "sizes": "512x512",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
